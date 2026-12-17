@@ -1,0 +1,7 @@
+# Konfigurasi OpenSSL minimal untuk DigitalSign
+[req]
+default_bits = 3072
+default_md = sha256
+distinguished_name = req_dn
+
+[req_dn]
